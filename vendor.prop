@@ -332,6 +332,12 @@ log.tag.WindowRootViewBinder=ERROR
 ro.vendor.mtk.sensor.support=yes
 persist.vendor.sensors.debug.hal=0
 
+# IMS 
+persist.vendor.ims.disableADBLogs=1
+persist.vendor.ims.disableDebugLogs=1
+persist.vendor.ims.disableIMSLogs=1
+persist.vendor.ims.disableQXDMLogs=1
+
 # TEE
 ro.vendor.mtk_tee_gp_support=1
 ro.vendor.mtk_trustonic_tee_support=1
