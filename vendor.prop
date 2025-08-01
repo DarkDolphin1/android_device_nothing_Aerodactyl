@@ -27,6 +27,7 @@ ro.vendor.bt.platform=6886
 persist.bluetooth.a2dp_offload.disabled=false
 persist.vendor.audio.leaudio_sw_offload=true
 persist.vendor.bluetooth.leaudio_mode=ums-cg
+ro.bluetooth.powerstats.disable=true
 
 # Bootloader
 ro.oem_unlock_supported=1
