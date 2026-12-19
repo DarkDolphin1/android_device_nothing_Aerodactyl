@@ -97,6 +97,7 @@ ro.surface_flinger.set_touch_timer_ms=200
 ro.surface_flinger.supports_background_blur=1
 ro.surface_flinger.uclamp.min=205
 ro.surface_flinger.use_content_detection_for_refresh_rate=true
+ro.surface_flinger.clear_slots_with_set_layer_buffer=false
 ro.surface_flinger.vsync_event_phase_offset_ns=8400000
 ro.surface_flinger.vsync_sf_event_phase_offset_ns=-10933333
 ro.surface_flinger.wcg_composition_dataspace=143261696
