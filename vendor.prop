@@ -66,9 +66,9 @@ ro.crypto.volume.options=aes-256-xts:aes-256-hctr2
 # Display
 debug.graphics.game_default_frame_rate.disabled=true
 debug.mediatek.disp_decompress=1
-debug.renderengine.backend=skiavk
+debug.renderengine.backend=skiavkthreaded
 debug.renderengine.blur_algorithm=kawase_darkmoon
-debug.hwui.renderer=skiavk
+debug.hwui.renderer=skiavkthreaded
 debug.sf.hwc.min.duration=8400000
 debug.sf.auto_latch_unsignaled=1
 debug.sf.enable_gl_backpressure=1
