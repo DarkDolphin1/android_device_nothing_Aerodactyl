@@ -26,7 +26,3 @@ cc_binary {
     ],
 }
 
-cc_library_shared {
-    name: "libaacvibrator",
-    soc_specific: true,
-}

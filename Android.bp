@@ -4,4 +4,8 @@
 //
 
 soong_namespace {
+        imports: [
+        ".",
+        "vendor/nothing/Aerodactyl",
+    ],
 }

@@ -5,7 +5,7 @@
  */
 
 #include <thread>
-
+#include <functional>
 #include <android-base/file.h>
 #include <android-base/stringprintf.h>
 
